@@ -1,0 +1,25 @@
+[project]
+name = "geopkg-importer"
+version = "0.1.0"
+description = "Default geopackage importer for Postgis"
+authors = [
+  { name="Rony Nedkov", email="rony.nedkov@ilent.nl" }
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "flake8",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["geopkg_importer*"]
